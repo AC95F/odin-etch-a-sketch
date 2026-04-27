@@ -1,10 +1,20 @@
 .container {
     display: flex;
     flex-wrap: wrap;
+    justify-self: center;
     width: 640px;
 }
 
 .square {
     border: 1px solid blue;
     padding: 18px;
+}
+
+button {
+    display: flex;
+    justify-self: center;
+    margin: 40px;
+    padding: 10px;
+    font-size: 24px;
+    font-weight: 900;
 }
