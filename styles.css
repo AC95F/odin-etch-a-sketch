@@ -1,0 +1,10 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 640px;
+}
+
+.square {
+    border: 1px solid blue;
+    padding: 18px;
+}
